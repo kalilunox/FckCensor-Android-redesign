@@ -1,0 +1,15 @@
+// Builds and exports test runtime inputs without starting Gradle's test-worker IPC.
+gradle.projectsEvaluated {
+    def app = gradle.rootProject.project(':app')
+    app.tasks.register('exportUnitTestRuntimeClasspath') {
+        dependsOn('compileDebugUnitTestKotlin', 'bundleDebugClassesToRuntimeJar', 'extractDebugUnitTestJavaRes')
+        doLast {
+            def testTask = app.tasks.named('testDebugUnitTest').get()
+            def outputDir = new File(app.buildDir, 'direct-junit')
+            outputDir.mkdirs()
+            new File(outputDir, 'runtime-classpath.txt').text = testTask.classpath.asPath
+            new File(outputDir, 'test-class-dirs.txt').text = testTask.testClassesDirs.asPath
+            println "Exported JUnit runtime inputs to ${outputDir}"
+        }
+    }
+}
