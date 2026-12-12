@@ -8,7 +8,7 @@
 
 [Скачать APK 0.2.0](https://github.com/kalilunox/FckCensor-Android-redesign/releases/download/v0.2.0/FckCensor-0.2.0-android7plus.apk) · [Страница релиза](https://github.com/kalilunox/FckCensor-Android-redesign/releases/tag/v0.2.0) · [История изменений](CHANGELOG.md)
 
-> **Это форк.** Исходники и APK взяты из [meli0r1/FckCensor-Android](https://github.com/meli0r1/FckCensor-Android) и опубликованы здесь с сборкой 0.2.0, снятой с установленного приложения. Подробности — в разделе [«Про APK в этом репозитории»](#про-apk-в-этом-репозитории).
+> **Это форк.** Исходники и APK взяты из [meli0r1/FckCensor-Android](https://github.com/meli0r1/FckCensor-Android) и опубликованы здесь вместе со сборкой 0.2.0, снятой с установленного приложения. Подробности — в разделе [«Про APK в этом репозитории»](#про-apk-в-этом-репозитории).
 
 ## Музыка и поиск
 
